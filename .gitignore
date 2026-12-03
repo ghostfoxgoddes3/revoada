@@ -8,6 +8,9 @@ red_*/
 **/gab_img/
 **/red_img/
 *.pdf
+# Exceção: as provas do simulado não têm dados de aluno e devem ser versionadas
+!dia1/Simulado_ENEM_Dia1.pdf
+!dia2/Simulado_ENEM_Dia2.pdf
 
 # Python
 __pycache__/

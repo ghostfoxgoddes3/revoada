@@ -16,11 +16,13 @@ revoada/
 ├── dia1/
 │   ├── corrigir_tri_dia1.py     # correção do Dia 1 (LC 1–45, CH 46–90)
 │   ├── gabarito_oficial.txt     # gabarito + classificação de dificuldade
+│   ├── Simulado_ENEM_Dia1.pdf   # prova do Dia 1
 │   └── gabaritos_txt/
-│       └── Exemplo.txt          # formato de entrada (anonimizado)
+│       └── Exemplo.txt          # formato de entrada (respostas fictícias)
 ├── dia2/
 │   ├── corrigir_tri_dia2.py     # correção do Dia 2 (CN 91–135, MT 136–180)
 │   ├── gabarito_oficial.txt
+│   ├── Simulado_ENEM_Dia2.pdf   # prova do Dia 2
 │   └── gabaritos_txt/
 │       └── Exemplo.txt
 ├── .gitignore
