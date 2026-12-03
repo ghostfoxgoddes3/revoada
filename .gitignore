@@ -1,0 +1,23 @@
+# Dados de alunos (NÃO versionar — contêm nomes reais e respostas)
+# Mantém apenas os exemplos anonimizados e os gabaritos oficiais.
+dia*/gabaritos_txt/*
+!dia*/gabaritos_txt/Exemplo.txt
+
+# Redações, imagens de cartões e PDFs com dados pessoais
+red_*/
+**/gab_img/
+**/red_img/
+*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Sistema / editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
